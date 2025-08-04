@@ -1,0 +1,141 @@
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Happy 3rd Monthsary, Panha ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fef9f4;
+      color: #444;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #fddde6;
+      color: #333;
+      padding: 2rem;
+      text-align: center;
+    }
+    nav {
+      background: #fff;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+    nav a {
+      text-decoration: none;
+      color: #e4717a;
+      font-weight: bold;
+    }
+    section {
+      max-width: 800px;
+      margin: auto;
+      padding: 2rem;
+    }
+    h2 {
+      color: #ff7a9c;
+    }
+    .timeline {
+      border-left: 2px solid #ffb6c1;
+      padding-left: 1rem;
+    }
+    .timeline div {
+      margin-bottom: 1rem;
+    }
+    .love-letter {
+      background-color: #fff0f5;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .surprise {
+      text-align: center;
+      margin-top: 2rem;
+    }
+    .btn {
+      padding: 0.8rem 1.2rem;
+      background-color: #ffaec9;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+      color: white;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    .hidden-note {
+      display: none;
+      margin-top: 1rem;
+      font-style: italic;
+      color: #555;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #fddde6;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Happy 3rd Monthsary, Panha 🌸</h1>
+  <p>Just a little something to show how much you mean to me.</p>
+  <button class="btn" onclick="playMusic()">🎵 Play Music</button>
+  <audio id="bg-music" loop>
+    <source src="/mnt/data/d4vd - Here With Me [Official Music Video].mp3" type="audio/mpeg" />
+    Your browser does not support the audio element.
+  </audio>
+</header>
+
+<nav>
+  <a href="#story">Our Story</a>
+  <a href="#letter">Letter</a>
+  <a href="#surprise">Surprise</a>
+</nav>
+
+<section id="story">
+  <h2>Our Story</h2>
+  <div class="timeline">
+    <div><strong>Day 1:</strong> I met someone who made the world feel softer.</div>
+    <div><strong>1st Month:</strong> I realized how easy it is to smile with you around.</div>
+    <div><strong>2nd Month:</strong> We made memories that I still replay in my head.</div>
+    <div><strong>3rd Month:</strong> I'm more certain than ever that you're incredibly special to me.</div>
+  </div>
+</section>
+
+<section id="letter">
+  <h2>Letter to Panha</h2>
+  <div class="love-letter">
+    <p>
+      Panha, from the very start, every moment I’ve spent with you has felt like discovering a new shade of happiness I didn’t even know existed. I’ve genuinely enjoyed your company throughout our entire relationship — those little everyday moments, the long talks, the laughter that comes easy when you’re around, and even the comfortable silences that say so much without words. You’ve brought a light into my life that softens the edges of even the hardest days and colors my world in ways I never imagined. Your kindness and warmth have been a steady comfort, like a gentle breeze on a hot day, refreshing and real. Being with you feels like home and adventure all at once — safe and exciting in equal measure.
+
+You have this incredible way of making ordinary things extraordinary, just by being yourself. Your smile brightens the room, and your heart shines through in everything you do. I love how easy it is to be around you, how natural it feels to share my thoughts and dreams, knowing you truly listen. You’ve taught me what it means to love openly and fully, to cherish both the highs and the quiet moments in between. I’m so thankful for all the memories we’ve made so far — each one a beautiful thread weaving together the story of us. And I can’t wait to see where this journey takes us next, because with you, every step feels meaningful. Panha, you’re my favorite person, my confidant, my joy, and I love you more deeply than words could ever capture. 💖
+    </p>
+  </div>
+</section>
+
+<section id="surprise" class="surprise">
+  <h2>Click the button below for a surprise!</h2>
+  <button class="btn" onclick="document.getElementById('note').style.display='block'">Reveal</button>
+  <div id="note" class="hidden-note">
+    🥰 I love you from the moon and back baby. Im never gonna give up on us and you have my word. P.S i got hard typin all this code 🥰
+  </div>
+</section>
+
+<footer>
+  Made with love by Areef for Panha 💕
+</footer>
+
+<script>
+  function playMusic() {
+    const music = document.getElementById('bg-music');
+    music.play();
+  }
+</script>
+
+</body>
+</html>
